@@ -125,8 +125,6 @@ Use Case:
 Diagram:
  
 ![Figure 2 Operations of User Types Use Case](http://developmentkaraoke.unaux.com/images/user.jpg)
-[[img/user.jpg|alt=Figure 2 Operations of User Types Use Case]]
-![](img/user.jpg)
 
 Brief Description:
 
