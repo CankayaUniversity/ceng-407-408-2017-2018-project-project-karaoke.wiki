@@ -85,7 +85,7 @@ Use Case:
 Diagram:
 
  
-![Figure 1 Operations of Administrator Use Case](https://hizliresim.com/0G3ZzZ)
+![Figure 1 Operations of Administrator Use Case](https://i.hizliresim.com/0G3ZzZ.png)
 
 Brief Description:
 
