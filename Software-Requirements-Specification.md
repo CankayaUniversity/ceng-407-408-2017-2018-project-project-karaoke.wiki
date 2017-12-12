@@ -126,7 +126,7 @@ Use Case:
 Diagram:
  
 ![Figure 2 Operations of User Types Use Case](https://i.hizliresim.com/XEZgM3.png)
-Figure 2 Operations of User Types Use Case
+![Figure 2 Operations of User Types Use Case]
 
 Brief Description:
 
