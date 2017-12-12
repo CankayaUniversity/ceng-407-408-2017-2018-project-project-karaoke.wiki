@@ -86,6 +86,7 @@ Diagram:
 
  
 ![Figure 1 Operations of Administrator Use Case](https://i.hizliresim.com/0G3ZzZ.png)
+Figure 1 Operations of Administrator Use Case
 
 Brief Description:
 
@@ -125,6 +126,7 @@ Use Case:
 Diagram:
  
 ![Figure 2 Operations of User Types Use Case](https://i.hizliresim.com/XEZgM3.png)
+Figure 2 Operations of User Types Use Case
 
 Brief Description:
 
