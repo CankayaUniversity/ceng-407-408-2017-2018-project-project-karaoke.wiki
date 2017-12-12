@@ -186,4 +186,3 @@ There should not be anything between the monitor and child. Otherwise, the child
 * [2] CMU Sphinx. (2017). Sphinx. Retrieved December 1, 2017, from System Requirements - Sphinx - Guide 0.23.1 Documentation: https://developer.parrot.com/docs/sphinx/system-requirements.html
 * [3] Ubuntu. (2017, October 3). Ubuntu Documentation. Retrieved December 1, 2017, from Installation/System Requirements: https://help.ubuntu.com/community/Installation/SystemRequirements
 
-[Our project's website](http://developmentkaraoke.unaux.com/MainPage.html)
