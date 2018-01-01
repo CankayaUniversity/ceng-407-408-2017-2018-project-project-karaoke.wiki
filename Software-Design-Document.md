@@ -1,3 +1,13 @@
+# Software Design Document
+
+**Development of a Karaoke Application for Language Learning**
+
+Mehmet Ali Bekereci      Ege Naz ALARSLAN      Tolga KARAMAN
+
+{c1311009, c1311002, c1111029}@student.cankaya.edu.tr
+
+_December 30, 2017_
+
 # 1. Introduction
 
 ## 1.1	Purpose
