@@ -12,19 +12,19 @@
 <\p>
 <h2 align="center"><i>Development of a Karaoke Application for Language Learning</i></h2>
 <p align="center">
-<b align="center"><i>Ege Naz Alarslan</i></b><br>
+<b align="center"><i>Ege Naz Alarslan Mehmet Ali Bekereci Tolga Karaman</i></b><br>
 <\p>
 <p align="center">
 <b align="center"><i>201311002</i></b><br>
 <\p>
 <p align="center">
-<b align="center"><i>Mehmet Ali Bekereci</i></b><br>
+<b align="center"><i></i></b><br>
 <\p>
 <p align="center">
 <b align="center"><i>201311009</i></b><br>
 <\p>
 <p align="center">
-<b align="center"><i>Tolga Karaman</i></b><br>
+<b align="center"><i></i></b><br>
 <\p>
 <p align="center">
 <b align="center"><i>201111029</i></b><br>
