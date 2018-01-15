@@ -15,20 +15,9 @@
 <b align="center"><i>Ege Naz Alarslan Mehmet Ali Bekereci Tolga Karaman</i></b><br>
 <\p>
 <p align="center">
-<b align="center"><i>201311002</i></b><br>
+<b align="center"><i>{c1311002, c1311009, c1111029}@student.cankaya.edu.tr</i></b><br>
 <\p>
-<p align="center">
-<b align="center"><i></i></b><br>
-<\p>
-<p align="center">
-<b align="center"><i>201311009</i></b><br>
-<\p>
-<p align="center">
-<b align="center"><i></i></b><br>
-<\p>
-<p align="center">
-<b align="center"><i>201111029</i></b><br>
-<\p>
+
 <p align="center">
 <b align="center">Advisor: Assist. Prof Dr. A.Nurdan Saran</b><br>
 <\p>
