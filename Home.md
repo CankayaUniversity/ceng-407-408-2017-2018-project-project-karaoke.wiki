@@ -23,7 +23,7 @@
 <li> Software Requirements Specification (SRS)</li>
 <li> <a href="http://developmentkaraoke.unaux.com/MainPage.html">This is our website!</a> </li>
 <li> Software Design Document (SDD)</li>
-<li> Project Work Plan</li>
+<li> <a href="https://docs.google.com/spreadsheets/d/1UvhSIQKB9O_zAtkDcbCTJLw2sfHCoISJobhdgsVElMs/edit?usp=sharing"> Project Work Plan</a></li>
 <li> Project Report PDF</li>
 <li> Project Presentation PDF</li>
 </ol> 
