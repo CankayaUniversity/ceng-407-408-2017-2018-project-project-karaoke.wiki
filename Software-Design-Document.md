@@ -77,9 +77,11 @@ Building and programming part of the application will be handled by JavaTM. Java
 
 ### 2.3.1	Karaoke System Design
 
-![Figure 1 Sequence Diagram](https://i.hizliresim.com/0GP879.jpg)
- 
-_Figure 1 Sequence Diagram_
+<p align="center">
+<img src="https://i.hizliresim.com/0GP879.jpg">
+<br\>
+<b align="center">Figure 1 Sequence Diagram</b>
+</p>
 
 The components of the Karaoke project are shown in Figure 1. All designed systems are shown on the block diagram. The system has X subsystems.
 
@@ -87,15 +89,19 @@ The components of the Karaoke project are shown in Figure 1. All designed system
 
 #### 2.3.2.1	Class Diagram
 
-![Figure 2 Class Diagram of Karaoke for Teacher](https://i.hizliresim.com/2EMy2v.jpg)
-
-_Figure 2 Class Diagram of Karaoke for Teacher_
+<p align="center">
+<img src="https://i.hizliresim.com/2EMy2v.jpg">
+<br\>
+<b align="center">Figure 2 Class Diagram of Karaoke for Teacher</b>
+</p>
 
 Figure 2. shows information about connections between the systems within the simulation. MasterMain Class is application main system, which includes other main components. This class responsible for running and linking main components within system. Karaoke Class is responsible for displaying and choosing song in the system and deciding which student will sing a song. SpeechRec Class is main class for examining the sound and calculating success rate. It is responsible for displaying flowing lyric animation, recording sound, speech-to-text operation, comparing files between original and recorded ones and calculating success rate for that song. ScoreSelect Class is responsible for displaying and selecting classes and student into a table for teacher. ScoreTable Class is responsible for displaying score history for specific class or student. Classes Class is main part of class roster operation. It is responsible for adding, updating and deleting a class. OperationClasses Class is responsible for add new student to any classes and also update or delete any student from any classes.
 
-![Figure 3 Class Diagram of Karaoke for Family Users](https://i.hizliresim.com/6y4QQW.jpg)
-
-_Figure 3 Class Diagram of Karaoke for Family Users_
+<p align="center">
+<img src="https://i.hizliresim.com/6y4QQW.jpg">
+<br\>
+<b align="center">Figure 3 Class Diagram of Karaoke for Family Users</b>
+</p>
 
 
 Figure 3. shows information about connections between the systems within the simulation. MasterMain Class is application main system, which includes other main components. This class responsible for running and linking main components within system. Karaoke Class is responsible for displaying and choosing song in the system and deciding which user will sing a song. SpeechRec Class is main class for examining the sound and calculating success rate. It is responsible for displaying flowing lyric animation, recording sound, speech-to-text operation, comparing files between original and recorded ones and calculating success rate for that song. ScoreSelect Class is responsible for displaying and selecting users into a table for family user. ScoreTable Class is responsible for displaying score history for specific user.  UserList Class is responsible for creating, updating or deleting another user in the system.
@@ -163,17 +169,23 @@ Figure 3. shows information about connections between the systems within the sim
 **Priority:** Medium
 
 ### 2.3.3	Activity Diagram
-![Figure 4 Activity Diagram](https://i.hizliresim.com/2JRY7O.jpg)
 
-_Figure 4 Activity Diagram_
+<p align="center">
+<img src="https://i.hizliresim.com/2JRY7O.jpg">
+<br\>
+<b align="center">Figure 4 Activity Diagram</b>
+</p>
 
 
 
 
 ### 2.3.4	Database Diagram
-![Figure 5 Database Diagram](https://i.hizliresim.com/A1vY4r.jpg)
 
-_Figure 5 Database Diagram_
+<p align="center">
+<img src="https://i.hizliresim.com/A1vY4r.jpg">
+<br\>
+<b align="center">Figure 5 Database Diagram</b>
+</p>
 
 
 ### 2.3.5	User Interfaces
@@ -200,9 +212,11 @@ In the animation system, the lyrics are displayed synchronously with the music.
 As a result, songs are sung on to the infrastructure and words are recorded. As a result of this, on the background is singed and words are recorded. The sphinx library is used to turn voices into words. How to add the Sphinx library is simple in the following screen picture.
 
 
-![Figure 6 Adding Sphinx library to the build path [2]](https://i.hizliresim.com/9D6R5k.png)
-
-_Figure 6 Adding Sphinx library to the build path [2]_
+<p align="center">
+<img src="https://i.hizliresim.com/9D6R5k.png">
+<br\>
+<b align="center">Figure 6 Adding Sphinx library to the build path [2]</b>
+</p>
  
  Sphinx-4 has 3 high-level recognition interfaces, LiveSpeechRecognizer, StreamSpeechRecognizer and SpeechAligner.
 Sphinx normally translates instantly, but unlike Sphinx, we do speech recognition on the previously recorded song. After the Speech to text operation, words are processed in a different text file. At the end of the processing, the words saved as a string are compared with the words in the original text. The result of the comparison is scored and added to the user's past score list.
