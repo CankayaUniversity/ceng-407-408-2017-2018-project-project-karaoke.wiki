@@ -171,7 +171,7 @@ _Figure 4 Activity Diagram_
 
 
 ### 2.3.4	Database Diagram
-![Figure 5 Database Diagram](https://i.hizliresim.com/vJ0mmR.jpg)
+![Figure 5 Database Diagram](https://i.hizliresim.com/A1vY4r.jpg)
 
 _Figure 5 Database Diagram_
 
