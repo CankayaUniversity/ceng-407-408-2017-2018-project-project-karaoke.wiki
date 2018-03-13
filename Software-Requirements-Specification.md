@@ -4,7 +4,7 @@
  <h1 align="center">ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT</h1>
 <h2 align="center">Software Requirements Specification</h2>
 <p align="center">
-<b>Version 1</b>
+<b>Version 1.1</b>
 <\p>
 <h2 align="center">CENG 407</h2>
 <p align="center">
