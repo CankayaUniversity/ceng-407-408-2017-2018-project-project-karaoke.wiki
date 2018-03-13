@@ -5,7 +5,7 @@
  <h1 align="center">ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT</h1>
 <h2 align="center">Software Design Document</h2>
 <p align="center">
-<b>Version 1</b>
+<b>Version 1.1</b>
 <\p>
 <h2 align="center">CENG 407</h2>
 <p align="center">
@@ -19,7 +19,7 @@
 <b align="center">{c1311009, c1311002, c1111029}@student.cankaya.edu.tr</b><br>
 <\p>
 <p align="center">
-<b align="center"><i>December 30, 2017</i></b><br>
+<b align="center"><i>March 13, 2018</i></b><br>
 <\p>
 
 # 1. Introduction
