@@ -183,7 +183,7 @@ Displaying lyrics on the screen with the song simultaneously is mandatory. Also,
 ## 3.4. Software System Attributes  
 
 ### 3.4.1. Portability 
-•	Karaoke Application for Language Learning will be developed with using combinations of Java, MATLAB and Sphinx.
+•	Karaoke Application for Language Learning will be developed with using combinations of Java, MySQL and Sphinx.
 •	This project can be used in all operating systems that are Mac OS, Windows and Ubuntu. However, the Sphinx provides a guarantee for the Ubuntu operating system. Although, it works on Windows and Mac OS, guarantee is not provided.
  
 ### 3.4.2. Performance  
@@ -192,7 +192,7 @@ Displaying lyrics on the screen with the song simultaneously is mandatory. Also,
   
 ### 3.4.3. Usability   
  
-* 	Each song takes about 2 minutes.
+* 	Each song takes about 3 minutes.
 * 	When user finish singing song, score should be displayed.
 
 ### 3.4.4.  Adaptability   
