@@ -302,7 +302,8 @@ Used to update contact information. This button performs the same operation as t
 |Setup|	Login with admin user.|
 |Procedure	|[A01] Select a song file.|
 ||	[V01] Select the text file where the lyrics are located.|
-|Cleanup	Go back to previous page.|
+||[V01] Music and lyrics are recorded in the system.|
+|Cleanup	|Go back to previous page.|
  
 
 ## 6.9 	GUI.ACC_BTN
@@ -318,6 +319,7 @@ Used to update contact information. This button performs the same operation as t
 |Setup	|Login with admin user.|
 |Procedure|	[A01] The username must be unique and must not contain any Turkish characters.|
 ||[A01] The password must be between 8 and 16 characters and must not contain any Turkish characters.|
+||[V01] It redirects to the add new user page.|
 |Cleanup|	Go back to previous page.|
 
 ## 6.10 	GUI.LOUT_BTN
@@ -332,6 +334,7 @@ Used to update contact information. This button performs the same operation as t
 |Dependency||	-
 |Setup|	Access to the system should be done.|
 |Procedure	|[A01] Go to login page.|
+||[V01] Go to login page.|
 |Cleanup|	Exit|
  
 
@@ -349,6 +352,7 @@ Used to update contact information. This button performs the same operation as t
 |Procedure	|[A01] Enter teacher information.|
 |	|[A02] The username must be unique and must not contain any Turkish characters.|
 ||	[A03] The password must be between 8 and 16 characters and must not contain any Turkish characters.|
+||[V01] The new teacher user is added to the system.|
 |Cleanup|	Go back to previous page.|
 
 ## 6.12 	GUI.ADDF_BTN
@@ -365,6 +369,7 @@ Used to update contact information. This button performs the same operation as t
 |Procedure|	[A01] Enter teacher information.|
 ||[A02] The username must be unique and must not contain any Turkish characters.|
 ||[A03] The password must be between 8 and 16 characters and must not contain any Turkish characters.|
+||[V01] The new teacher user is added to the system.|
 |Clean up|	Go back to previous page.|
  
 
@@ -380,6 +385,7 @@ Used to update contact information. This button performs the same operation as t
 |Dependency	|At least one page needs to be advanced.|
 |Setup	|Access to the system should be provided.|
 |Procedure|	[A01] Select “Previous” button.|
+||[V01] It is redirected to the previous page.|
 |Cleanup|	Go back to previous page.|
 
 ## 6.14 	GUI.START_BTN
@@ -394,6 +400,7 @@ Used to update contact information. This button performs the same operation as t
 |Dependency	|-|
 |Setup|	The karaoke should be started.|
 |Procedure|	[A01] Select “Start” button.|
+||[V01] Karaoke is started.|
 |Cleanup|	Karaoke Screen|
  
 
@@ -410,6 +417,7 @@ Used to update contact information. This button performs the same operation as t
 |Setup	|Karaoke should be started and login with teacher user.|
 |Procedure|	[A01] Select “Start” button.|
 ||[A02] Select “View Score Table” button.|
+||[V01] The score table opens.|
 |Cleanup|	Go back to previous page.|
 
 ## 6.16 	GUI.CDPLAY_BTN
@@ -424,6 +432,7 @@ Used to update contact information. This button performs the same operation as t
 |Dependency	|Must be at least 1 class registered in the system.|
 |Setup	|  Must be entered with the teacher user.|
 |Procedure	|[A01] Select “Classes Display” button.|
+||[V01] Opens the class's information sheet.|
 |Cleanup|	Go back to previous page.|
  
 
@@ -439,6 +448,7 @@ Used to update contact information. This button performs the same operation as t
 |Dependency|	-|
 |Setup|	Login with teacher user.|
 |Procedure|	[A01] “ADD NEW CLASS” button should be visible.|
+||[V01] Redirects to the class add page.|
 |Cleanup	|Go back to previous page.|
 
 ## 6.18 	GUI.DLTC_BTN
@@ -453,6 +463,9 @@ Used to update contact information. This button performs the same operation as t
 |Dependency	|Must be at least 1 class registered in the system.|
 |Setup	|Login with teacher user.|
 |Procedure|	[A01] Select “Delete Class” button.|
+||[A02] The desired class to delete is selected from the list.|
+||[A03] Select the class from the list, click the Delete button.|
+||[V01] Deletes the selected class from the system.|
 |Cleanup|	Go back to previous page.|
  
 
@@ -467,7 +480,10 @@ Used to update contact information. This button performs the same operation as t
 |Estimated Time Needed	|1 Minutes|
 |Dependency|	Must be at least 1 class registered in the system.|
 |Setup|	Login with teacher user.|
-|Procedure|	[A01] New information should not be the same as old information.|
+|Procedure|	[A01] Select “Update Class” button.|
+||[A02] The information to be changed is written in the relevant box.|
+||[A03] The update button is pressed to save the changed information.|
+||[V01] Updates class information.|
 |Cleanup|	Go back to previous page.|
 
 ## 6.20 	GUI.VIEW_BTN
@@ -483,6 +499,7 @@ Used to update contact information. This button performs the same operation as t
 |Setup	|Karaoke should be started and login with family user.|
 |Procedure|	[A01] Select “Start” button.|
 ||[A02] Select “View Score Table” button.|
+||[V01] The score table opens.|
 |Cleanup|	Go back to previous page.|
  
 
@@ -497,9 +514,10 @@ Used to update contact information. This button performs the same operation as t
 |Estimated Time Needed|	1 Minutes|
 |Dependency|	-|
 |Setup	|Login with teacher or family.|
-|Procedure|	[A01] Enter person/students information.|
-||	[A02] The username must be unique and must not contain any Turkish characters.|
-||	[A03] The password must be between 8 and 16 characters and must not contain any Turkish characters.|
+|Procedure|	[A01] Select Add Person/Students button.|
+||[A02] Enter person/students information|
+||[A03] Person's information is written in the boxes without using Turkish characters.|
+||[V01] New student or person is added to the system.|
 |Cleanup	|Go back to previous page.|
 
 ## 6.22 	GUI.DLT_BTN
@@ -514,6 +532,9 @@ Used to update contact information. This button performs the same operation as t
 |Dependency	|-|
 |Setup|	Login with teacher or family.|
 |Procedure	|[A01] Select 'Delete' button.|
+||[A02] The person to be deleted is selected from the list.|
+||[A03] Select 'Delete' button.|
+||[V01] The contact is deleted from the system.|
 |Cleanup|	Go back to previous page.|
  
 
@@ -529,5 +550,8 @@ Used to update contact information. This button performs the same operation as t
 |Dependency	|-|
 |Setup	|Login with teacher or family.|
 |Procedure	|[A01] Select 'Update' button.|
+||[A02] The information to be changed is written in the relevant box.
+||[A03] The update button is pressed to save the changed information.
+||[V01] Updates class information.|
 |Cleanup|	Go back to previous page.|
 
