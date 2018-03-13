@@ -163,7 +163,7 @@ Figure 3. shows information about connections between the systems within the sim
 **Priority:** Medium
 
 ### 2.3.3	Activity Diagram
-![Figure 4 Activity Diagram](https://i.hizliresim.com/JO5X7B.jpg)
+![Figure 4 Activity Diagram](https://i.hizliresim.com/2JRY7O.jpg)
 
 _Figure 4 Activity Diagram_
 
