@@ -83,7 +83,7 @@ We decided to use the scrum, which is one of the agile project management method
 ### 3.1.1. User interfaces 
 The user interface will be worked on Ubuntu 14.04+ and Debian8+ [3]. 
 ### 3.1.2. Hardware interfaces 
-This software requires one microphone, one speaker, a microphone jag and speaker jag. Depends on the microphone that user provide, it might requires installing necessary drivers in order to use device properly.  
+This software requires one microphone, one earphone, a microphone jag. The user will be listen the song from earphone and sing the song. Depends on the microphone that user provide, it might requires installing necessary drivers in order to use device properly.
 ### 3.1.3. Software interfaces 
 There are no external software interfce requirements.
 ### 3.1.4. Communications interfaces
@@ -119,12 +119,12 @@ Initial Step by Step Description:
 
 1.	Administrator shall entry to application via using unique name and their password.
 1.1.	If the user name or password is invalid,  user will try to login again.
-2.	Administrator shall add songs to the system according to level. Songs shall be three levels. At the same time, their lyrics have to add to the system.
+2.	Administrator shall add songs to the system. At the same time, their lyrics have to add to the system.
 3.	Administrator has the authority to update the song like as changing lyrics, rename song name etc..
 4.	Administrator has the authority to delete song from system.
 5.	Administrator has the authority creating account according to types of user. Teacher and family user will have access to the application interface that is specific to them and the operations that they can do will be determined by these interfaces.
 5.1.	If user type is family user, s/he can add user, delete user, update user and update personal information different from teacher. 
-5.2.	If user type is teacher, administrator shall create a class rooster for class. Teacher can delete, update existing class roster or create a new class via teacher type account, different from family user. 
+5.2.	If user type is teacher, teacher can delete, update class roster or create a new class via teacher type account, different from family user. 
 6.	Administrator has the authority to update all user types like as changing username or password.
 7.	Administrator has the authority to delete all user types from system.
 8.	Administrator can exit from the application.
@@ -192,9 +192,8 @@ Displaying lyrics on the screen with the song simultaneously is mandatory. Also,
   
 ### 3.4.3. Usability   
  
-* 	There are three levels for songs.
 * 	Each song takes about 2 minutes.
-* 	When user finish singing song, their score and whether the user has passed the level should be displayed.
+* 	When user finish singing song, score should be displayed.
 
 ### 3.4.4.  Adaptability   
 •	This project can be used in all operating systems that are Mac OS, Windows and Ubuntu.
