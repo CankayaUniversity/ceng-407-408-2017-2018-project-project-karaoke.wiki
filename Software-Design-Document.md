@@ -78,7 +78,7 @@ Building and programming part of the application will be handled by JavaTM. Java
 ### 2.3.1	Karaoke System Design
 
 <p align="center">
-<img src="https://i.hizliresim.com/0GP879.jpg">
+<img src="https://i.hizliresim.com/VD2Qly.jpg">
 <br\>
 <b align="center">Figure 1 Sequence Diagram</b>
 </p>
