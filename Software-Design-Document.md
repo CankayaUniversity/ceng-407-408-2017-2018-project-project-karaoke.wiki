@@ -90,9 +90,9 @@ The components of the Karaoke project are shown in Figure 1. All designed system
 #### 2.3.2.1	Class Diagram
 
 <p align="center">
-<img src="https://i.hizliresim.com/2EMy2v.jpg">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/UserUML.png">
 <br\>
-<b align="center">Figure 2 Class Diagram of Karaoke for Teacher</b>
+<b align="center">Figure 2 Class Diagram of Karaoke for User</b>
 </p>
 
 Figure 2. shows information about connections between the systems within the simulation. MasterMain Class is application main system, which includes other main components. This class responsible for running and linking main components within system. Karaoke Class is responsible for displaying and choosing song in the system and deciding which user will sing a song. SpeechRec Class is main class for examining the sound and calculating success rate. It is responsible for displaying flowing lyric animation, recording sound, speech-to-text operation, comparing files between original and recorded ones and calculating success rate for that song. ScoreSelect Class is responsible for displaying and selecting users into a table for family user. ScoreTable Class is responsible for displaying score history for specific user.  UserList Class is responsible for creating, updating or deleting another singer in the system.
