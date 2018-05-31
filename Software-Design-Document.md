@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://i.hizliresim.com/9mvZn5.png">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/9mvZn5.png">
 </p>
  <h1 align="center">ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT</h1>
 <h2 align="center">Software Design Document</h2>
@@ -169,7 +169,7 @@ Figure 2. shows information about connections between the systems within the sim
 ### 2.3.4	Database Diagram
 
 <p align="center">
-<img src="https://i.hizliresim.com/A1vY4r.jpg">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/Databese.png">
 <br\>
 <b align="center">Figure 4 Database Diagram</b>
 </p>
@@ -199,12 +199,12 @@ As a result, songs are sung on to the infrastructure and words are recorded. As 
 
 
 <p align="center">
-<img src="https://i.hizliresim.com/9D6R5k.png">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/sphinx.png">
 <br\>
 <b align="center">Figure 5 Adding Sphinx library to the build path [2]</b>
 </p>
  
- Sphinx-4 has 3 high-level recognition interfaces, LiveSpeechRecognizer, StreamSpeechRecognizer and SpeechAligner.
+Sphinx-4 has 3 high-level recognition interfaces, LiveSpeechRecognizer, StreamSpeechRecognizer and SpeechAligner.
 Sphinx normally translates instantly, but unlike Sphinx, we do speech recognition on the previously recorded song. After the Speech to text operation, words are processed in a different text file. At the end of the processing, the words saved as a string are compared with the words in the original text. The result of the comparison is scored and added to the user's past score list.
 # References
 * [1]	Atmaca, G. (2014, September 04). Koç Sistem. Retrieved December 12, 2017, from AGILE YAKLAŞIMI VE SCRUM YÖNTEMİ | Koç Sistem: https://www.kocsistem.com.tr/agle-yaklasm-ve-scrum-yontem/
