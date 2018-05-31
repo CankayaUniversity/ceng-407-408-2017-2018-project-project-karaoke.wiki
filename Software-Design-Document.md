@@ -78,7 +78,7 @@ Building and programming part of the application will be handled by JavaTM. Java
 ### 2.3.1	Karaoke System Design
 
 <p align="center">
-<img src="https://i.hizliresim.com/VD2Qly.jpg">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/">
 <br\>
 <b align="center">Figure 1 Sequence Diagram</b>
 </p>
@@ -158,7 +158,7 @@ Figure 2. shows information about connections between the systems within the sim
 ### 2.3.3	Activity Diagram
 
 <p align="center">
-<img src="https://i.hizliresim.com/2JRY7O.jpg">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/ActivityDiagram.png">
 <br\>
 <b align="center">Figure 3 Activity Diagram</b>
 </p>
