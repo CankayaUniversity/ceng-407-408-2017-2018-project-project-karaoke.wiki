@@ -29,8 +29,8 @@
 This software design document describes the architecture and system design of project titled as “Development of a Karaoke Application for Language Learning”.
 The target audience of the project is children who are pre-kindergarten level or elementary school level in nursery schools. This application will provide an opportunity to learning English language with more educational yet fun way by using key elements of Karaoke game for children. Our aim for this project is creating a joyful and educational environment that will help children for understanding and learning English language and teach them how to pronounce English words. 
 
-The purpose of “Development of a Karaoke Application for Language Learning” project is to design “Karaoke for Kids” application which includes many songs, lyrics and score table for both schools and families who willing to provide children an opportunity to learn and understand English language with the proper level for their age. This application consists of three main parts which are displaying animations and lyrics to the screen, recording user’s voice and operate with that sound, displaying the score table. In the part of displaying animations and lyrics to the screen in the application, user will select a song in the playlist that they’ve chosen and managed. After that, application will open karaoke panel for user to see the lyrics with appealing animation that display simultaneously with the song and listening the song. In the recording user’s voice and operate with that sound part of the application, user will sing the song that she/he had chosen earlier, by using microphone simultaneously with the screen that shows lyrics of the song and application will record user’s voice and start examining that sound. The way of examining of the sound is includes some steps which are background subtraction of the sound, recognizing the speech in the sound by using frequency of the sound for the specific period time with real-time speech recognition, translating the speech into text and store that text. After the examination of the sound, application will calculate the success rate of similarity between original song and user’s voice and send the details of success to the score table. User can only sing one song at a time and can see the score table after the examining process is done. In the part of displaying the score table in the application, user can see the details of success rate which consist of percentage of similarity and number of words that match with the original song, which song that user sing, which user sing a song, and date.  
-Our application is designed to be used with screen, microphone, speaker, keyboard and mouse. In order to increase the rate of reliability, high quality microphones may use but regardless the type of microphone application will run anyways.
+The purpose of “Development of a Karaoke Application for Language Learning” project is to design “Karaoke for Kids” application which includes many songs, lyrics and score table for both schools and families who willing to provide children an opportunity to learn and understand English language with the proper level for their age. This application consists of three main parts which are displaying animations and lyrics to the screen, recording user’s voice and operate with that sound, displaying the score table. In the part of displaying animations and lyrics to the screen in the application, user will select a song in the playlist that they’ve chosen and managed. After that, application will open karaoke panel for user to see the lyrics with appealing animation that display simultaneously with the song and listening the song. In the recording user’s voice and operate with that sound part of the application, user will sing the song that she/he had chosen earlier, by using microphone simultaneously with the screen that shows lyrics of the song and application will record user’s voice and start examining that sound. The way of examining of the sound is includes some steps which are background subtraction of the sound, recognizing the speech in the sound with real-time speech recognition, translating the speech into text and store that text. After the examination of the sound, application will calculate the success rate of similarity between original song and user’s voice and send the details of success to the score table. User can only sing one song at a time and can see the score table after the examining process is done. In the part of displaying the score table in the application, user can see the details of success rate which consist of percentage of similarity and number of words that match with the original song, which song that user sing, which user sing a song, and date.  
+Our application is designed to be used with headphone, screen, microphone, speaker, keyboard and mouse. In order to increase the rate of reliability, high quality microphones may use but regardless the type of microphone application will run anyways.
 In order to supply a better inclusion, this SDD consist of various diagrams such as UML diagram of the project, activity diagram and block diagram. 
 
 ## 1.2	Scope
@@ -108,18 +108,17 @@ Figure 3. shows information about connections between the systems within the sim
 
 #### 2.3.2.2	Account Management
 
-**Summary:** Account management system is used by all types of users and admin. For schools, teacher can add, update or delete class roster. For family users, parents can update their personal information, add, update or delete family another family user. Login and logout are available for both teachers and family users. Admin can login, logout, create family user or teacher account, update or delete any user in the account management system.
+**Summary:** Account management system is used by all types of users and admin. For schools, teacher can add, update or delete class roster. For family users, parents can update their personal information, add, update or delete family another family user. Login and logout are available for both users. Admin can login, logout, create singer account, update or delete any user in the account management system.
 
-**Actor:** Admin, Teacher, Family User
+**Actor:** Admin, User
 
 **Precondition:** User must run the application.
 
 **Basic Sequence:**
-1.	Family user and teacher must login to the application by entering his/her email or username and password.
-2.	Family user can update their personal information by selecting Update Personal Information link from family user’s menu.
-3.	Teacher can list, add, update or delete class roster by selecting “Classes” link in the teacher’s menu.
-4.	Admin can create, update or delete family user or teacher account in the “Accounts” link in the admin panel by clicking create, update or delete buttons.
-5.	 Any user can exit from the system by clicking “Logout” button on the menu.
+1.	User must login to the application by entering his/her email or username and password.
+2.	User can update their personal information by selecting Update Personal Information link from family user’s menu.
+3.	Admin can create, update or delete user account in the “Delete User”, "Add User" link in the admin panel by clicking create, update or delete buttons.
+4.	 Any user can exit from the system by clicking “Logout” button on the menu.
 
 **Exception:** Application may not find any connection to the database.
 
@@ -129,19 +128,18 @@ Figure 3. shows information about connections between the systems within the sim
 
 #### 2.3.2.3	Karaoke Panel
 
-**Summary:** This system is used by all types of users includes admin. Admin can add, delete or update song to the system with manipulating the lyrics also. Family user and teacher can select a song in the playlist that consist of the songs in the system and start playing the song. After that, system will calculate the success rate based on the similarity between recorded file and original file.
+**Summary:** This system is used by all types of users includes admin. Admin can add, delete or update song to the system with manipulating the lyrics also. User can select a song in the playlist that consist of the songs in the system and start playing the song. After that, system will calculate the success rate based on the similarity between recorded file and original file.
 
-**Actor:** Admin, Teacher, Family User
+**Actor:** Admin, User
 
-**Precondition:** Users must login to the system. For admin, adding song with lyric is a must. For family user and teacher, selecting a song and selecting Karaoke Panel in the menu is a must. Family user must choose which user will sing a song, and teacher must choose which class and which student will sing a song before playing a song. 
+**Precondition:** Users must login to the system. For admin, adding song with lyric is a must. For users, selecting a song and selecting Karaoke Panel in the menu is a must. Users must choose which user will sing which song before playing a song. 
 
 **Basic Sequence:**
-1.	Admin can add, delete or update song to the system with manipulating the lyrics also by selecting “Songs” link in the admin menu by clicking add, delete or update song.
-2.	Family user can select an any user by selecting “Select Player” button in the Karaoke Panel.
-3.	Teacher can select a class and select a student by selecting “Select Class” and “Select Student” buttons in the Karaoke Panel.
-4.	Family user and teacher can select a song in the playlist that consist of the songs in the system and by clicking “Sing” button in the panel, they can start playing the song.
-5.	Family user and teacher can sing a song by using microphone simultaneously with the original song that hearable from speaker.
-6.	Family user and teacher can see the lyrics on the screen by the flowing animation simultaneously with original song that hearable from speaker. 
+1.	Admin can add, delete or update song to the system with manipulating the lyrics also by selecting “Add Song” or "Delete Song" link in the admin menu by clicking add, delete or update song.
+2.	Users can select an any user by selecting “Singers” choicebox in the Karaoke Panel.
+3.	Users can select a song in the playlist that consist of the songs in the system and by clicking “Song” choicebox in the panel, they can start playing the song.
+4.	Users can sing a song by using microphone simultaneously with the original song that hearable from headphone.
+5.	Users can see the lyrics on the screen by the flowing animation simultaneously with original song that hearable from speaker. 
 
 **Exception:** Microphone can be failed or may not be connected to the computer properly. Application may not find any connection to the database that consist of songs.
 
@@ -151,16 +149,14 @@ Figure 3. shows information about connections between the systems within the sim
 
 #### 2.3.2.4	Score Table
 
-**Summary:** This system is used by family users and teachers. After using Karaoke Panel, depends on the similarity of words that recorded between original file and recorded file, each user will get an success rate and number of words that pronounce correctly for each song by displaying in the table.
+**Summary:** This system is used by users. After using Karaoke Panel, depends on the similarity of words that recorded between original file and recorded file, each user will get an success rate and number of words that pronounce correctly for each song by displaying in the table.
 
-**Actor:** Teacher, Family User
+**Actor:** Users
 
-**Precondition:** Family user and teacher can run Karaoke Panel at least one time before opening score table. 
+**Precondition:** User can run Karaoke Panel at least one time before opening score table. 
 
 **Basic Sequence:**
-1.	Family user can see the success rate for each user by selecting “Select User” button in the “View Score Table” link in the application.
-2.	Teacher can see the success rate for each class by selecting “Select Class” button in the “View Score Table” link in the application.
-3.	Teacher can see the success rate for each student by selecting “Select Student” button in the “View Score Table” link in the application.
+1.	User can see the success rate which consists of song, date and score information for each user by selecting “Singer” choicebox in the “Score Table” link in the application.
 
 **Exception:** Application may not find any connection to the database that list of scores.
 
@@ -190,18 +186,17 @@ Figure 3. shows information about connections between the systems within the sim
 
 ### 2.3.5	User Interfaces
 
-The GUI design is an interface design aimed at the ideal use of the system by the actors. There are 3 user inputs in this design. These inputs are; Teacher User, Family User and Admin.
- In Teacher User, there are 4 subsystems including Main Menu, Karaoke Panel, Classes and View Score Table. The main menu is the start page of the program. On this screen, the user can login, view how the program will be used, and terminate the program. Teachers can access the Karaoke Panel after login into the system. If the student who is singing is registered in the system, it is selected from the registration list. This panel provide can listen to the song, see the lyrics simultaneously and record the singed song. These operations are enriched with an animation. When teachers want to add a new class, they can create a new class by pressing the 'create class' button on the screen. The classes they create are created automatically by their own account. They can add the classes they choose by selecting the students who are registered on the system. Teachers can view past scores of students by clicking on the 'View Score Table' button.
- Family User consists of 4 subsystems. These; Main menu, Karaoke Panel, Update Personal Information and View Score Table systems. The section that differs from the teacher entry is the Update Personal Information page. Other sections have the same function. Family User cannot create a New Family or Class. They can only change the information of the people in the account given to them.
-Admin is the end user login. Admin login is allowed to 2 important subsystems. There are 3 different transactions in Account section. These operations include adding students, deleting students and updating students. Admin can create a new student record by pressing the 'Add New Student' button. For each student created, the system automatically generates a new id (depending on the selected school). Likewise, pressing the 'Delete Student' Button will delete the student information and the deleted id will become available again. The main reason why the Songs system belongs to the Admin Entry is that the song's infrastructure and vocal separation process is performed. This is done by the system after the 'Add Songs' button is pressed. At the end of the process, the 'Add Lyrics' button is pressed and a Text File can be added.
+The GUI design is an interface design aimed at the ideal use of the system by the actors. There are 2 user inputs in this design. These inputs are; User and Admin.
+ In User, there are 4 subsystems including Main Menu, Karaoke Panel, Classes and Score Table. The main menu is the start page of the program. On this screen, the user can login, view how the program will be used, and terminate the program. User can access the Karaoke Panel after login into the system. If the user who is singing is registered in the system, it is selected from the registration list. This panel provide can listen to the song, see the lyrics simultaneously and record the singed song. These operations are enriched with an animation. User can view past scores of each singer by clicking on the 'Score Table' button. User can add, update or delete another singer to the system.
+Admin is the end user login. Admin login is allowed to 2 important subsystems. There are 3 different transactions in Account section. These operations include adding users, deleting users. Admin can create a new user record by pressing the 'Add User' button. For each user created, the system automatically generates a new id. Likewise, pressing the 'Delete User' button will delete the user information and the deleted id will never become available again. The main reason why the Songs system belongs to the Admin Entry is that the song's infrastructure and vocal separation process is performed. This is done by the system after the 'Add Song' button is pressed. At the end of the process, the 'Add Lyrics' button is pressed and a Text File can be added.
 
 #### 2.3.5.1	View Score Table
 
-This system calculates the percentage of correctly matched audio frequencies and the percentage of correctly matched lyrics. This system calculates the percentage of correctly matching lyrics. After calculating the correctness of the words in the text file added to the 'Add Lyrics' Button in the Admin User interface, they are processed in the 'View Score Table'.
+This system calculates the percentage of correctly matched lyrics. This system calculates the percentage of correctly matching lyrics. After calculating the correctness of the words in the text file added to the 'Add Lyrics' Button in the Admin User interface, they are processed in the 'Score Table'.
 
 #### 2.3.5.2	Sound Processing
 
-All the functional requirements of the Karaoke Program are realized in this system. The Sound Processing system has 4 subsystems. These are Background Subtraction, Record, Speech-To-Text and Comparison. As a result of the 'Add Songs' operation on the Admin User side, the background is separated from the vocal. When the karaoke program starts, recording automatically begins to record the sound from the microphone. The sound from the microphone is converted to text simultaneously. The converted text file is compared with the text file in which the original words are found.
+All the functional requirements of the Karaoke Program are realized in this system. The Sound Processing system has 4 subsystems. These are Background Subtraction, Record, Speech-To-Text and Comparison. As a result of the 'Add Songs' operation on the Admin User side, the background is separated from the vocal. When the karaoke program starts, recording automatically begins to record the sound from the microphone. The sound from the microphone is converted to text with double time of the period of the song itself. The converted text is compared with the text in which the original words are found.
 
 #### 2.3.5.3	Animation Design
 
@@ -226,4 +221,3 @@ Sphinx normally translates instantly, but unlike Sphinx, we do speech recognitio
 * [3]	Java. (2017, December 30). Java. Retrieved December 30, 2017, from What is Java technology and why do I need it?: https://www.java.com/en/download/faq/whatis_java.xml
 * [4]	Lamere, P., Kwok, P., Gouvêa, E., Raj, B., Singh, R., Walker, W., . . . Wolf, P. (2003). THE CMU SPHINX-4 SPEECH RECOGNITION SYSTEM. IEEE Intl. Conf. on Acoustics, Speech and Signal Processing, Vol. 1. Retrieved December 15, 2017, from https://pdfs.semanticscholar.org/5064/c602c3a57f4e6f1e4c8f8fb137384c5d41a7.pdf
 * [5]	Oracle. (2017, September 18). Oracle Java Documentation. Retrieved December 16, 2017, from About the Java Technology (The Java™ Tutorials) >Getting Started > The Java Technology Phenomenon: https://docs.oracle.com/javase/tutorial/getStarted/intro/definition.html
-
