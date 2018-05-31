@@ -146,15 +146,9 @@ Use Case:
 Diagram:
  
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/useCaseUserFamily.png">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/useCaseUser.png">
 <br/>
 <i>Figure 2 Operations of Family User Use Case</i>
-</p>
-<br/>
-<p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/userCaseUserTeacher.png">
-<br/>
-<i>Figure 3 Operations of Teacher Use Case</i>
 </p>
 
 Brief Description:
