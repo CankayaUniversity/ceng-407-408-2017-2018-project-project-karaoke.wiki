@@ -95,16 +95,7 @@ The components of the Karaoke project are shown in Figure 1. All designed system
 <b align="center">Figure 2 Class Diagram of Karaoke for Teacher</b>
 </p>
 
-Figure 2. shows information about connections between the systems within the simulation. MasterMain Class is application main system, which includes other main components. This class responsible for running and linking main components within system. Karaoke Class is responsible for displaying and choosing song in the system and deciding which student will sing a song. SpeechRec Class is main class for examining the sound and calculating success rate. It is responsible for displaying flowing lyric animation, recording sound, speech-to-text operation, comparing files between original and recorded ones and calculating success rate for that song. ScoreSelect Class is responsible for displaying and selecting classes and student into a table for teacher. ScoreTable Class is responsible for displaying score history for specific class or student. Classes Class is main part of class roster operation. It is responsible for adding, updating and deleting a class. OperationClasses Class is responsible for add new student to any classes and also update or delete any student from any classes.
-
-<p align="center">
-<img src="https://i.hizliresim.com/6y4QQW.jpg">
-<br\>
-<b align="center">Figure 3 Class Diagram of Karaoke for Family Users</b>
-</p>
-
-
-Figure 3. shows information about connections between the systems within the simulation. MasterMain Class is application main system, which includes other main components. This class responsible for running and linking main components within system. Karaoke Class is responsible for displaying and choosing song in the system and deciding which user will sing a song. SpeechRec Class is main class for examining the sound and calculating success rate. It is responsible for displaying flowing lyric animation, recording sound, speech-to-text operation, comparing files between original and recorded ones and calculating success rate for that song. ScoreSelect Class is responsible for displaying and selecting users into a table for family user. ScoreTable Class is responsible for displaying score history for specific user.  UserList Class is responsible for creating, updating or deleting another user in the system.
+Figure 2. shows information about connections between the systems within the simulation. MasterMain Class is application main system, which includes other main components. This class responsible for running and linking main components within system. Karaoke Class is responsible for displaying and choosing song in the system and deciding which user will sing a song. SpeechRec Class is main class for examining the sound and calculating success rate. It is responsible for displaying flowing lyric animation, recording sound, speech-to-text operation, comparing files between original and recorded ones and calculating success rate for that song. ScoreSelect Class is responsible for displaying and selecting users into a table for family user. ScoreTable Class is responsible for displaying score history for specific user.  UserList Class is responsible for creating, updating or deleting another singer in the system.
 
 #### 2.3.2.2	Account Management
 
@@ -169,7 +160,7 @@ Figure 3. shows information about connections between the systems within the sim
 <p align="center">
 <img src="https://i.hizliresim.com/2JRY7O.jpg">
 <br\>
-<b align="center">Figure 4 Activity Diagram</b>
+<b align="center">Figure 3 Activity Diagram</b>
 </p>
 
 
@@ -180,7 +171,7 @@ Figure 3. shows information about connections between the systems within the sim
 <p align="center">
 <img src="https://i.hizliresim.com/A1vY4r.jpg">
 <br\>
-<b align="center">Figure 5 Database Diagram</b>
+<b align="center">Figure 4 Database Diagram</b>
 </p>
 
 
@@ -210,7 +201,7 @@ As a result, songs are sung on to the infrastructure and words are recorded. As 
 <p align="center">
 <img src="https://i.hizliresim.com/9D6R5k.png">
 <br\>
-<b align="center">Figure 6 Adding Sphinx library to the build path [2]</b>
+<b align="center">Figure 5 Adding Sphinx library to the build path [2]</b>
 </p>
  
  Sphinx-4 has 3 high-level recognition interfaces, LiveSpeechRecognizer, StreamSpeechRecognizer and SpeechAligner.
