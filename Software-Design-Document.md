@@ -78,7 +78,7 @@ Building and programming part of the application will be handled by JavaTM. Java
 ### 2.3.1	Karaoke System Design
 
 <p align="center">
-<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/sequence.png">
 <br\>
 <b align="center">Figure 1 Sequence Diagram</b>
 </p>
