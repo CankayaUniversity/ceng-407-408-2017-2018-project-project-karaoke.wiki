@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.hizliresim.com/9mvZn5.png">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/9mvZn5.png">
 </p>
  <h1 align="center">ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT</h1>
 <h2 align="center">Software Requirements Specification</h2>
@@ -98,18 +98,18 @@ Use Case:
 * 	Login
 * 	Add Song
 * 	Add Lyrics
-* 	Update Song
 * 	Delete Song
 * 	Create Teacher/Family User Account
-* 	Update User
 * 	Delete User
 * 	Logout
 
 Diagram:
 
- 
-![Figure 1 Operations of Administrator Use Case](https://i.hizliresim.com/0G3ZzZ.png)
-Figure 1 Operations of Administrator Use Case
+ <p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/userCaseAdmin.png">
+<br/>
+<i>Figure 1 Operations of Administrator Use Case</i>
+</p>
 
 Brief Description:
 
@@ -140,16 +140,22 @@ Use Case:
 * 	Add Family User
 * 	Update Family User
 * 	Delete Family User
-* 	Add Class Roster
-* 	Update Class Roster
-* 	Delete Class Roster
 * 	Logout
 
 
 Diagram:
  
-![Figure 2 Operations of User Types Use Case](https://i.hizliresim.com/XEZgM3.png)
-Figure 2 Operations of User Types Use Case
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/useCaseUserFamily.png">
+<br/>
+<i>Figure 2 Operations of Family User Use Case</i>
+</p>
+<br/>
+<p align="center">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/userCaseUserTeacher.png">
+<br/>
+<i>Figure 3 Operations of Teacher Use Case</i>
+</p>
 
 Brief Description:
 
