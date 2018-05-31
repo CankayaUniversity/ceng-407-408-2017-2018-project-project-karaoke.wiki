@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.hizliresim.com/9mvZn5.png">
+<img src="https://github.com/CankayaUniversity/ceng-407-408-project-project-karaoke/wiki/images/9mvZn5.png">
 </p>
  <h1 align="center">ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT</h1>
 <h2 align="center">Development of a Karaoke Application for Language Learning</h2>
