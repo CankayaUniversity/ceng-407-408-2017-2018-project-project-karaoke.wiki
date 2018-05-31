@@ -1,20 +1,28 @@
 <p align="center">
 <img src="https://i.hizliresim.com/9mvZn5.png">
 </p>
+<h1 align="center"><b>ÇANKAYA UNIVERSITY FACULTY OF ENGINEERING COMPUTER ENGINEERING DEPARTMENT</b></h1>
+<h2 align="center">Software Requirements Specification</h2>
+<p align="center">
+<b>Version 1.1</b>
+<\p>
 <p>
-<h1 align="center"><i><b>Software Requirements Specification</b></i></h1>
-</p>
-<br>
-<p>
+<h2 align="center">CENG 407</h2>
+<p align="center">
+<b align="center">Innovative System Design and Development I</b>
+<\p>
 <h2 align="center"><i>Development of a Karaoke Application for Language Learning</i></h2>
 </p>
 <br>
-<p align="center"><i>Ege Naz Alarslan</i><\p>
+<p align="center"><i> Ege Naz Alarslan </i><\p>
 <p align="center"><i>201311002</i><\p>
 <p align="center"><i>Mehmet Ali Bekereci</i><\p>
 <p align="center"><i>201311009</i><\p>
 <p align="center"><i>Tolga Karaman</i><\p>
 <p align="center"><i>201111029</i><\p>
+<p align="center">
+<b align="center"><i>May 31, 2018</i></b><br>
+<\p>
 
 # **1. Introduction**
 
