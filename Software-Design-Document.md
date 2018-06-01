@@ -65,7 +65,7 @@ The aim of our project is building a platform that provides language learning fo
 
 ## 2.1	Software Development Methodology Used
 
-We decided to use the scrum, which is one of the agile project management methodologies for our project because of the success rate of the agile method is higher than the waterfall method [1]. In this project management methodology, main work is divided into four sprints that will complete within average 30 days. Our project based on implementation of feature extraction methods, background subtraction methods, speech to text methods etc. and all of these steps related with each other. Because of this, main work is divided into sprints in scrum methodology and these sprints provide to reduce risk and releasing a high-quality product.
+We decided to use the scrum, which is one of the agile project management methodologies for our project because of the success rate of the agile method is higher than the waterfall method [4]. In this project management methodology, main work is divided into four sprints that will complete within average 30 days. Our project is based on that works by integrating libraries and API's. Because of this, we think that using scrum to reduce the problems that could occur in their integration.
 
 ## 2.2	Technology Used
 
